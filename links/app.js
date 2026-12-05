@@ -76,9 +76,9 @@ const DEFAULT_CONFIG = {
       icon: "briefcase",
       title: "Cases",
       description: "Projetos de identidade e estratégia desenvolvidos pela Legado.",
-      buttonText: "Ver no Behance",
+      buttonText: "Ver os cases",
       buttonType: "arrow",
-      url: "https://www.behance.net/kaioveiga1",
+      url: "/cases",
       bgImage: "assets/3d-card-agenda.jpg"
     },
     {
